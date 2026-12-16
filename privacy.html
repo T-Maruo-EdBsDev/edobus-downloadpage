@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - エドバス</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #ffffff;
+      --text: #111827;
+      --text-muted: #4b5563;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 32px 20px 80px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: left;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #f3f4f6;
+      color: #374151;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+      letter-spacing: 0.05em;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .updated-date {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    section {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    p {
+      font-size: 0.925rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      font-size: 0.925rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .contact-box {
+      padding-left: 12px;
+      border-left: 2px solid #d1d5db;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: left;
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <span class="badge">PRIVACY POLICY</span>
+      <h1>プライバシーポリシー</h1>
+      <p class="updated-date">制定日：2026年12月16日</p>
+    </header>
+
+    <section>
+      <h2>1. はじめに</h2>
+      <p>
+        本プライバシーポリシーは、アプリケーション「エドバス」（以下「本アプリ」といいます）における利用者情報の取り扱いについて定めるものです。本アプリをご利用いただくにあたり、以下の内容をご確認・ご同意ください。
+      </p>
+    </section>
+
+    <section>
+      <h2>2. 取得する情報と利用目的</h2>
+      <p>本アプリでは、サービスの提供および品質向上のために、以下の情報を取り扱います。</p>
+      <ul>
+        <li>
+          <strong>プッシュ通知の権限および通知トークン：</strong><br>
+          運行情報や重要なお知らせを端末へ配信するために、通知の許可権限および端末固有のプッシュ通知トークンを取得・利用します。通知の許可は端末の設定画面からいつでも変更できます。
+        </li>
+        <li>
+          <strong>混雑状況の投稿・リアルタイム集計データ：</strong><br>
+          利用者が送信した混雑状況に関する情報（混雑度、送信日時など）をリアルタイムで集計し、他の利用者へ現在の混雑状況を共有する目的で利用します。これらのデータには個人を特定する情報は含まれません。
+        </li>
+        <li>
+          <strong>アクセス状況・利用ログデータ：</strong><br>
+          本アプリの利用状況の把握、アクセス数の集計、および不具合の改善・システム安定運用のために、画面閲覧や機能利用に関する匿名のアクセスデータを収集します。
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 外部サービスの利用（データの保管・集計）</h2>
+      <p>
+        本アプリでは、混雑状況のリアルタイム集計およびアクセス数のデータ保存・管理のために、クラウドデータベース基盤である <strong>Supabase（Supabase, Inc.）</strong> を利用しています。
+      </p>
+      <p>
+        送信されたデータは適切なアクセス制御のもとで管理され、個人を特定できる情報と紐づけて保存されることはありません。Supabaseにおけるデータの取り扱いについては、<a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabaseのプライバシーポリシー</a>をご確認ください。
+      </p>
+    </section>
+
+    <section>
+      <h2>4. 第三者への提供</h2>
+      <p>
+        法令に基づく場合を除き、取得した情報を利用者の同意なく第三者に提供することはありません。なお、リアルタイム集計された混雑状況データは、個人の特定が不可能な統計情報として本アプリ上で全利用者に公開されます。
+      </p>
+    </section>
+
+    <section>
+      <h2>5. プライバシーポリシーの変更</h2>
+      <p>
+        本アプリの機能追加や法令の改正等に伴い、本ポリシーの内容を予告なく改定することがあります。変更後のプライバシーポリシーは、本ページに掲載した時点から効力を生じるものとします。
+      </p>
+    </section>
+
+    <section>
+      <h2>6. お問い合わせ</h2>
+      <p>本アプリにおける情報の取り扱いに関するご質問やご要望は、以下までお問い合わせください。</p>
+      <div class="contact-box">
+        エドバス 開発・運営窓口<br>
+        連絡先：<strong><!-- ▼ ここに連絡用メールアドレスやフォームURLを記載してください ▼ -->your-email@example.com</strong>
+      </div>
+    </section>
+
+    <footer>
+      <p><a href="./index.html">← エドバス ベータ版 配布ページへ戻る</a></p>
+    </footer>
+  </div>
+
+</body>
+</html>
